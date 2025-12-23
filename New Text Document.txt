@@ -1,0 +1,6 @@
+https://github.com/Southern-Exposure-Seed-Exchange/southernexposure.com   (E-commerce Website)
+https://github.com/materialize-labs/ai-optimized-starter-app   (Enterprise Web Application)
+https://github.com/CromwellCMS/Cromwell (CMS)
+https://github.com/Hoppipollala/wcbdx (Brand Identity & Design System)
+https://github.com/GeonhanLee/SputnikaGame-GameOff2023  (unity)
+https://github.com/codebucks27/Nextjs-contentlayer-blog   (Content Strategy & SEO Optimization)
